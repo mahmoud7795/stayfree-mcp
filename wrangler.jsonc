@@ -1,0 +1,15 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "stayfree-mcp",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-11-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
+  "vars": {
+    // Your time zone (IANA name). Days and hours are counted in this zone.
+    "TIMEZONE": "Africa/Cairo"
+  },
+  // Stores this connector's StayFree device ID and your device group. Created automatically on deploy.
+  "kv_namespaces": [{ "binding": "STATE","id": "74e266aa514248b18d23e324f3f80c7f" }],
+  "observability": { "enabled": true }
+}
